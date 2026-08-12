@@ -15,20 +15,20 @@ async function request(path, options = {}) {
 }
 
 export const OrganisationApi = {
-  list: () => request("/api/organisations"),
-  get: (id) => request(`/api/organisations/${id}`),
-  departments: (id) => request(`/api/organisations/${id}/departments`),
-  students: (id) => request(`/api/organisations/${id}/students`),
-  create: (payload) => request("/api/organisations", { method: "POST", body: JSON.stringify(payload) }),
-  update: (id, payload) => request(`/api/organisations/${id}`, { method: "PUT", body: JSON.stringify(payload) }),
-  remove: (id) => request(`/api/organisations/${id}`, { method: "DELETE" }),
+  list: () => request("/api/v1/organisations"),
+  get: (id) => request(`/api/v1/organisations/${id}`),
+  departments: (id) => request(`/api/v1/organisations/${id}/departments`),
+  students: (id) => request(`/api/v1/organisations/${id}/students`),
+  create: (payload) => request("/api/v1/organisations", { method: "POST", body: JSON.stringify(payload) }),
+  update: (id, payload) => request(`/api/v1/organisations/${id}`, { method: "PUT", body: JSON.stringify(payload) }),
+  remove: (id) => request(`/api/v1/organisations/${id}`, { method: "DELETE" }),
 };
 
 export const DepartmentApi = {
-  list: () => request("/api/departments"),
-  get: (id) => request(`/api/departments/${id}`),
-  students: (id) => request(`/api/departments/${id}/students`),
-  create: (payload) => request("/api/departments", { method: "POST", body: JSON.stringify(payload) }),
-  update: (id, payload) => request(`/api/departments/${id}`, { method: "PUT", body: JSON.stringify(payload) }),
-  remove: (id) => request(`/api/departments/${id}`, { method: "DELETE" }),
+  list: () => request("/api/v1/departments"),
+  get: (id) => request(`/api/v1/departments/${id}`),
+  students: (id) => request(`/api/v1/departments/${id}/students`),
+  create: (payload) => request("/api/v1/departments", { method: "POST", body: JSON.stringify(payload) }),
+  update: (id, payload) => request(`/api/v1/departments/${id}`, { method: "PUT", body: JSON.stringify(payload) }),
+  remove: (id) => request(`/api/v1/departments/${id}`, { method: "DELETE" }),
 };

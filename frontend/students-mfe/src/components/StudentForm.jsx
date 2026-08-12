@@ -70,7 +70,7 @@ export default function StudentForm() {
       } else {
         await StudentApi.create(payload);
       }
-      navigate("/");
+      navigate("..");
     } catch (e) {
       setError(e.message);
     } finally {
@@ -121,7 +121,7 @@ export default function StudentForm() {
           <button type="submit" className="btn-primary" disabled={saving}>
             {saving ? "Saving…" : "Save"}
           </button>
-          <button type="button" onClick={() => navigate("/")} className="btn-secondary">
+          <button type="button" onClick={() => navigate("..")} className="btn-secondary">
             Cancel
           </button>
         </div>

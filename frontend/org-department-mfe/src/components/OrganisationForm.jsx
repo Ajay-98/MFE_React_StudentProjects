@@ -32,7 +32,7 @@ export default function OrganisationForm() {
       } else {
         await OrganisationApi.create(form);
       }
-      navigate("/");
+      navigate("..");
     } catch (e) {
       setError(e.message);
     } finally {
@@ -61,7 +61,7 @@ export default function OrganisationForm() {
           <button type="submit" className="btn-primary" disabled={saving}>
             {saving ? "Saving…" : "Save"}
           </button>
-          <button type="button" onClick={() => navigate("/")} className="btn-secondary">
+          <button type="button" onClick={() => navigate("..")} className="btn-secondary">
             Cancel
           </button>
         </div>

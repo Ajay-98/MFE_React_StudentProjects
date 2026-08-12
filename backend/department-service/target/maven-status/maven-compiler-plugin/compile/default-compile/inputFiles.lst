@@ -1,0 +1,13 @@
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/DepartmentServiceApplication.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/client/StudentClient.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/config/WebClientConfig.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/controller/DepartmentController.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/dto/DepartmentRequest.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/dto/DepartmentResponse.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/dto/StudentResponse.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/entity/Department.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/exception/GlobalExceptionHandler.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/exception/ResourceNotFoundException.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/exception/StudentServiceUnavailableException.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/repository/DepartmentRepository.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/department-service/src/main/java/com/org/service/DepartmentService.java

@@ -1,0 +1,9 @@
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/StudentServiceApplication.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/controller/StudentController.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/dto/StudentRequest.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/dto/StudentResponse.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/entity/Student.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/exception/GlobalExceptionHandler.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/exception/ResourceNotFoundException.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/repository/StudentRepository.java
+/Users/ajai/Documents/GitHub/MFE_React_StudentProjects/backend/student-service/src/main/java/com/orgapp/student/service/StudentService.java

@@ -57,7 +57,7 @@ export default function StudentList() {
     <div>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <h1>Students</h1>
-        <Link to="/new" className="btn-primary">+ New Student</Link>
+        <Link to="new" className="btn-primary">+ New Student</Link>
       </div>
 
       <div style={{ display: "flex", gap: 16, margin: "16px 0" }}>
@@ -105,7 +105,7 @@ export default function StudentList() {
                 <td>{deptNameById[s.departmentId] || s.departmentId}</td>
                 <td>{s.enrollmentDate}</td>
                 <td style={{ textAlign: "right" }}>
-                  <button onClick={() => navigate(`/${s.id}/edit`)} className="btn-secondary">Edit</button>
+                  <button onClick={() => navigate(`${s.id}/edit`)} className="btn-secondary">Edit</button>
                   <button onClick={() => handleDelete(s.id)} className="btn-danger">Delete</button>
                 </td>
               </tr>

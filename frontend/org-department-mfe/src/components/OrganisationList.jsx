@@ -33,7 +33,7 @@ export default function OrganisationList() {
     <div>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <h1>Organisations</h1>
-        <Link to="/new" className="btn-primary">+ New Organisation</Link>
+        <Link to="new" className="btn-primary">+ New Organisation</Link>
       </div>
       {error && <p style={{ color: "#b00020" }}>{error}</p>}
       <table className="data-table">
@@ -49,7 +49,7 @@ export default function OrganisationList() {
           {organisations.map((org) => (
             <tr key={org.id}>
               <td>
-                <Link to={`/${org.id}`}>{org.name}</Link>
+                <Link to={`${org.id}`}>{org.name}</Link>
               </td>
               <td>{org.code}</td>
               <td>{org.address}</td>

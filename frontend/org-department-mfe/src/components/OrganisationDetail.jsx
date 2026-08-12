@@ -34,7 +34,7 @@ export default function OrganisationDetail() {
     if (!window.confirm("Delete this organisation and all its departments?")) return;
     try {
       await OrganisationApi.remove(id);
-      navigate("/");
+      navigate("..");
     } catch (e) {
       setError(e.message);
     }
@@ -46,7 +46,7 @@ export default function OrganisationDetail() {
   return (
     <div>
       <p>
-        <Link to="/">&larr; All organisations</Link>
+        <Link to="..">&larr; All organisations</Link>
       </p>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <div>
@@ -56,14 +56,14 @@ export default function OrganisationDetail() {
           </p>
         </div>
         <div>
-          <Link to={`/${id}/edit`} className="btn-secondary">Edit</Link>
+          <Link to="edit" className="btn-secondary">Edit</Link>
           <button onClick={handleDeleteOrg} className="btn-danger">Delete</button>
         </div>
       </div>
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 32 }}>
         <h2>Departments</h2>
-        <Link to={`/${id}/departments/new`} className="btn-primary">+ New Department</Link>
+        <Link to="departments/new" className="btn-primary">+ New Department</Link>
       </div>
       <table className="data-table">
         <thead>
@@ -83,7 +83,7 @@ export default function OrganisationDetail() {
                 <Link to={`/students?departmentId=${dept.id}`}>View students</Link>
               </td>
               <td style={{ textAlign: "right" }}>
-                <Link to={`/${id}/departments/${dept.id}/edit`} className="btn-secondary">Edit</Link>
+                <Link to={`departments/${dept.id}/edit`} className="btn-secondary">Edit</Link>
                 <button onClick={() => handleDeleteDept(dept.id)} className="btn-danger">Delete</button>
               </td>
             </tr>

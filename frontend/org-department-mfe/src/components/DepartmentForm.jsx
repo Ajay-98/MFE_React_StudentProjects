@@ -33,7 +33,7 @@ export default function DepartmentForm() {
       } else {
         await DepartmentApi.create(payload);
       }
-      navigate(`/${orgId}`);
+      navigate(`../${orgId}`);
     } catch (e) {
       setError(e.message);
     } finally {
@@ -58,7 +58,7 @@ export default function DepartmentForm() {
           <button type="submit" className="btn-primary" disabled={saving}>
             {saving ? "Saving…" : "Save"}
           </button>
-          <button type="button" onClick={() => navigate(`/${orgId}`)} className="btn-secondary">
+          <button type="button" onClick={() => navigate(`../${orgId}`)} className="btn-secondary">
             Cancel
           </button>
         </div>
