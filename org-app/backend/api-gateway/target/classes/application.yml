@@ -1,0 +1,42 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOrigins:
+              - "http://localhost:3000"
+              - "http://localhost:3001"
+              - "http://localhost:3002"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowedHeaders: "*"
+            allowCredentials: true
+      routes:
+        - id: org-department-service
+          uri: ${ORG_DEPARTMENT_SERVICE_URL:http://localhost:8081}
+          predicates:
+            - Path=/api/organisations/**,/api/departments/**
+        - id: student-service
+          uri: ${STUDENT_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/students/**
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
+
+logging:
+  level:
+    org.springframework.cloud.gateway: INFO
